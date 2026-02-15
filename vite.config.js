@@ -4,5 +4,5 @@ import tailwind from '@tailwindcss/vite';
 
 export default defineConfig({
   plugins: [react(), tailwind()],
-  base: "/Portfolio-React/" // Capital R!
+  base: '/Portfolio-React/'  // <-- exactly your repo name
 });
