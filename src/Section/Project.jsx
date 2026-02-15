@@ -10,34 +10,37 @@ const projects = [
     link: "#",
     github: "#",
   },
+ 
+  
   {
-    title: "E-Commerce Platform",
+    title: "Eloria",
     description:
-      "A full-featured e-commerce solution with inventory management, payment processing, and analytics dashboard.",
-    image: "/projects/project2.png",
-    tags: ["Next.js", "Stripe", "PostgreSQL", "Tailwind"],
-    link: "#",
-    github: "#",
+      "Eloria is a women’s clothing web store showcasing trendy outfits, allowing users to browse collections and explore fashion styles online.",
+    image: "public/Eloria.png",
+    tags: ["HTML", "CSS", "JavaScript", "Tailwind CSS", "Copilot"],
+    link: "https://eloria1.vercel.app",
+    github: "https://github.com/dheerajjjjsahu/eloria",
   },
   {
-    title: "PortFolio",
+    title: "Portfolio",
     description:
-      "An intelligent writing tool powered by GPT-4, helping users create better content faster.",
-    image: "/public/Portfolio.png",
-    tags: ["HTML", "CSS", "JS", "OpenAi"],
+      "A personal portfolio website that highlights projects and skills, built with interactive sections and smooth design using HTML, CSS, and JavaScript.",
+    image: "public/Portfolio.png",
+    tags: ["HTML", "CSS", "JavaScript", "OpenAI"],
     link: "https://dheerajjjjsahu.github.io/Portfolio/",
-    github: "",
+    github: "https://github.com/dheerajjjjsahu/Portfolio",
   },
   {
     title: "SidCup Family Golf",
     description:
-      "A collaborative workspace for teams with real-time updates, task tracking, and integrations.",
-    image: "/public/Sidcup.png",
-    tags: ["HTML", "CSS","JS"],
+      "A collaborative team workspace web app where users can track tasks, share updates, and manage projects in real time.",
+    image: "public/Sidcup.png",
+    tags: ["HTML", "CSS", "JavaScript"],
     link: "https://dheerajjjjsahu.github.io/sidcup-familygolf/",
-    github: "",
-  },
-];
+    github: "https://github.com/dheerajjjjsahu/sidcup-familygolf",
+  }
+]
+
 
 export const Projects = () => {
   return (
