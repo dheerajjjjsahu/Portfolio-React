@@ -137,7 +137,7 @@ export const Hero = () => {
               />
               <div className="relative glass rounded-3xl p-2 glow-border">
                 <img
-                  src="public/photo.jpeg"
+                  src="photo.jpeg"
                   alt="Dheeraj Sahu"
                   className="w-full  object-cover rounded-2xl"
                 />

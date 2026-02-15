@@ -8,7 +8,7 @@ const testimonials = [
     author: "Project Mentor",
     role: "Kapil Sharma",
     avatar:
-      "/public/Kapil.jpg",
+      "Kapil.jpg",
   },
   {
     quote:
@@ -24,7 +24,7 @@ const testimonials = [
     author: "Senior Developer",
     role: "Nikhil Sharma",
     avatar:
-      "/public/NIkhil.jpg",
+      "Nikhil.jpg",
   },
   {
     quote:

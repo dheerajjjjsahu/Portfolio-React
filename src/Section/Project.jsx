@@ -16,7 +16,7 @@ const projects = [
     title: "Eloria",
     description:
       "Eloria is a women’s clothing web store showcasing trendy outfits, allowing users to browse collections and explore fashion styles online.",
-    image: "public/Eloria.png",
+    image: "Eloria.png",
     tags: ["HTML", "CSS", "JavaScript", "Tailwind CSS", "Copilot"],
     link: "https://eloria1.vercel.app",
     github: "https://github.com/dheerajjjjsahu/eloria",
@@ -25,7 +25,7 @@ const projects = [
     title: "Portfolio",
     description:
       "A personal portfolio website that highlights projects and skills, built with interactive sections and smooth design using HTML, CSS, and JavaScript.",
-    image: "public/Portfolio.png",
+    image: "Portfolio.png",
     tags: ["HTML", "CSS", "JavaScript", "OpenAI"],
     link: "https://dheerajjjjsahu.github.io/Portfolio/",
     github: "https://github.com/dheerajjjjsahu/Portfolio",
@@ -34,7 +34,7 @@ const projects = [
     title: "SidCup Family Golf",
     description:
       "A collaborative team workspace web app where users can track tasks, share updates, and manage projects in real time.",
-    image: "public/Sidcup.png",
+    image: "Sidcup.png",
     tags: ["HTML", "CSS", "JavaScript"],
     link: "https://dheerajjjjsahu.github.io/sidcup-familygolf/",
     github: "https://github.com/dheerajjjjsahu/sidcup-familygolf",
